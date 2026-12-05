@@ -1,0 +1,13 @@
+# Explicit file allowlist. Do not place CDC records, credentials or run outputs here.
+*
+!.gitignore
+!README.md
+!run.py
+!src/
+src/*
+!src/input_readers.py
+!src/prepare_primary.py
+!src/prepare_common.py
+!src/association.R
+!src/prediction.R
+
